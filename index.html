@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Namma Spot | Fresh Juice Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Namma Spot home">
+      <span class="brand-mark">NS</span>
+      <span>Namma Spot</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#menu">Menu</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Fresh juices, shakes, and coolers</p>
+        <h1>Namma Spot</h1>
+        <p class="hero-text">A warm neighborhood juice bar serving bright, made-to-order drinks with fresh fruit, gentle spice, and no fuss.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#order">Order Now</a>
+          <a class="button secondary" href="#menu">View Menu</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of fresh juice glasses and fruit">
+        <div class="sun"></div>
+        <div class="glass glass-tall">
+          <span></span>
+        </div>
+        <div class="glass glass-short">
+          <span></span>
+        </div>
+        <div class="fruit orange"></div>
+        <div class="fruit lime"></div>
+        <div class="leaf leaf-one"></div>
+        <div class="leaf leaf-two"></div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Simple menu</p>
+        <h2>Pick your favorite</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-icon mango"></div>
+          <div>
+            <h3>Mango Magic</h3>
+            <p>Sweet mango, milk, a pinch of cardamom.</p>
+          </div>
+          <strong>Rs. 80</strong>
+        </article>
+        <article class="menu-card">
+          <div class="menu-icon watermelon"></div>
+          <div>
+            <h3>Watermelon Chill</h3>
+            <p>Cold watermelon juice with mint and lime.</p>
+          </div>
+          <strong>Rs. 60</strong>
+        </article>
+        <article class="menu-card">
+          <div class="menu-icon citrus"></div>
+          <div>
+            <h3>Orange Sunrise</h3>
+            <p>Fresh orange, carrot, and ginger sparkle.</p>
+          </div>
+          <strong>Rs. 70</strong>
+        </article>
+        <article class="menu-card">
+          <div class="menu-icon berry"></div>
+          <div>
+            <h3>Berry Blend</h3>
+            <p>Strawberry, banana, curd, and honey.</p>
+          </div>
+          <strong>Rs. 95</strong>
+        </article>
+        <article class="menu-card">
+          <div class="menu-icon green"></div>
+          <div>
+            <h3>Green Boost</h3>
+            <p>Apple, cucumber, spinach, lemon, and mint.</p>
+          </div>
+          <strong>Rs. 85</strong>
+        </article>
+        <article class="menu-card">
+          <div class="menu-icon shake"></div>
+          <div>
+            <h3>Choco Banana Shake</h3>
+            <p>Banana, cocoa, milk, and crushed nuts.</p>
+          </div>
+          <strong>Rs. 90</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section order-section" id="order">
+      <div class="order-copy">
+        <p class="eyebrow">Quick order</p>
+        <h2>Tell us what to make</h2>
+        <p>Choose a drink, serving size, and pickup time. We will keep it chilled and ready at the counter.</p>
+      </div>
+      <form class="order-form" id="orderForm">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="98765 43210" required>
+        </label>
+        <label>
+          Juice
+          <select name="juice" id="juiceSelect" required>
+            <option value="80">Mango Magic</option>
+            <option value="60">Watermelon Chill</option>
+            <option value="70">Orange Sunrise</option>
+            <option value="95">Berry Blend</option>
+            <option value="85">Green Boost</option>
+            <option value="90">Choco Banana Shake</option>
+          </select>
+        </label>
+        <label>
+          Size
+          <select name="size" id="sizeSelect" required>
+            <option value="0">Regular</option>
+            <option value="25">Large + Rs. 25</option>
+            <option value="45">Bottle + Rs. 45</option>
+          </select>
+        </label>
+        <label>
+          Quantity
+          <input type="number" name="quantity" id="quantityInput" min="1" max="20" value="1" required>
+        </label>
+        <label>
+          Pickup time
+          <input type="time" name="time" required>
+        </label>
+        <label class="full-width">
+          Notes
+          <textarea name="notes" rows="4" placeholder="Less sugar, no ice, extra mint..."></textarea>
+        </label>
+        <div class="form-footer full-width">
+          <p>Total: <strong id="orderTotal">Rs. 80</strong></p>
+          <button class="button primary" type="submit">Place Order</button>
+        </div>
+        <p class="form-message full-width" id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="contact-section" id="contact">
+    <div>
+      <p class="eyebrow">Contact us</p>
+      <h2>Drop by Namma Spot</h2>
+      <p>Fresh juice counter near your favorite hangout. Open daily from 9:00 AM to 10:00 PM.</p>
+    </div>
+    <address>
+      <a href="tel:+919876543210">+91 98765 43210</a>
+      <a href="mailto:hello@nammaspot.example">hello@nammaspot.example</a>
+      <span>12 Market Road, Bengaluru</span>
+    </address>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
